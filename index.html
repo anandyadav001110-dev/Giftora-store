@@ -30,7 +30,7 @@
 */
 const SUPABASE_URL="https://pccxudymbwdbgusyuffg.supabase.co/rest/v1/";
 const SUPABASE_ANON_KEY="sb_publishable_vmW42ZxPK6Ra2xjdT832cw_kaPHXtaB";
-const configured=SUPABASE_URL.startsWith("https://")&&SUPABASE_ANON_KEY.startsWith("ey");
+const configured=SUPABASE_URL.startsWith("https://pccxudymbwdbgusyuffg.supabase.co/rest/v1/")&&SUPABASE_ANON_KEY.startsWith("sb_publishable_vmW42ZxPK6Ra2xjdT832cw_kaPHXtaB");
 const db=configured?window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
 let products=[],cart={},orders=[],isAdmin=false,settings={wa:"",upi:""};
 const $=id=>document.getElementById(id), ru=n=>"₹"+Number(n||0).toLocaleString("en-IN");
