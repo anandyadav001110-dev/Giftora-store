@@ -28,9 +28,9 @@
   SECURITY: This client uses Supabase Auth + Row Level Security.
   Set SUPABASE_URL and SUPABASE_ANON_KEY below. Never put service_role key here.
 */
-const SUPABASE_URL="https://pccxudymbwdbgusyuffg.supabase.co/rest/v1/";
+const SUPABASE_URL="https://pccxudymbwdbgusyuffg.supabase.co";
 const SUPABASE_ANON_KEY="sb_publishable_vmW42ZxPK6Ra2xjdT832cw_kaPHXtaB";
-const configured=SUPABASE_URL.startsWith("https://pccxudymbwdbgusyuffg.supabase.co/rest/v1/")&&SUPABASE_ANON_KEY.startsWith("sb_publishable_vmW42ZxPK6Ra2xjdT832cw_kaPHXtaB");
+const configured=SUPABASE_URL.startsWith("https://pccxudymbwdbgusyuffg.supabase.co")&&SUPABASE_ANON_KEY.startsWith("sb_publishable_vmW42ZxPK6Ra2xjdT832cw_kaPHXtaB");
 const db=configured?window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
 let products=[],cart={},orders=[],isAdmin=false,settings={wa:"",upi:""};
 const $=id=>document.getElementById(id), ru=n=>"₹"+Number(n||0).toLocaleString("en-IN");
